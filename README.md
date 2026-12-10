@@ -61,9 +61,17 @@ contains these eight effects too and defines the same class name.
 
 ## Full pack
 
-**[Crisp Juice on itch.io](https://anipixels.itch.io/crisp-juice)** has **68 effects** - these 8 and 60 more, in six categories: Gems (30: gem bursts, match pops,
-tileable horizontal and vertical line blasts), Rewards (10: coins, stars), Celebration (7: confetti, fireworks, a tileable falling
-confetti loop), Impacts (8), Magic (6) and Highlights (7 loops). Same sheet format and the same `CrispVfx` script.
+**[Crisp Juice on itch.io](https://anipixels.itch.io/crisp-juice)** ($6.99) has **149 casual-game VFX sprite sheets** across 11 categories (Gems, Rewards, Celebration, Impacts, Magic, Highlights, Text Pops, Elements, Auras, Emotes and Trails), with Godot 4 scenes, an offline searchable `CATALOG.html` browser and a starter `Unity/CrispJuiceSpritePlayer.cs` C# script.
+
+Or get all 24 Crisp packs in one download: [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
